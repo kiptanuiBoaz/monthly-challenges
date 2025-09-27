@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+{% load static%}
+
+{% block page_title %}Monthly Challenges{% endblock %}
+{% block content %}
+    
+    <ul><h1>Monthly Challenges</h1>
+        {% for month in months %}
+            <li>
+                <a href="{% url 'month-challenge' month %}">{{ month|title }}</a>
+            </li>
+        {% endfor %}
+    </ul>
+
+{% endblock %}
